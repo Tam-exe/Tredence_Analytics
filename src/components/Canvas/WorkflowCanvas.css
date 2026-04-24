@@ -1,0 +1,98 @@
+/* ============================================================
+   Workflow Canvas Styles
+   ============================================================ */
+
+.workflow-canvas-wrapper {
+  flex: 1;
+  height: 100%;
+  position: relative;
+}
+
+.workflow-canvas-wrapper .react-flow {
+  background: #0a0e14;
+}
+
+/* Grid dots background */
+.workflow-canvas-wrapper .react-flow__background {
+  opacity: 0.4;
+}
+
+/* Controls panel */
+.workflow-canvas-wrapper .react-flow__controls {
+  background: #161b22;
+  border: 1px solid #21262d;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.workflow-canvas-wrapper .react-flow__controls button {
+  background: transparent;
+  color: #94a3b8;
+  border-color: #21262d;
+  width: 28px;
+  height: 28px;
+}
+
+.workflow-canvas-wrapper .react-flow__controls button:hover {
+  background: #1c2128;
+  color: #e2e8f0;
+}
+
+.workflow-canvas-wrapper .react-flow__controls button svg {
+  fill: currentColor;
+}
+
+/* MiniMap */
+.workflow-canvas-wrapper .react-flow__minimap {
+  background: #111827;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Edge styles */
+.workflow-canvas-wrapper .react-flow__edge-path {
+  stroke: #475569;
+  stroke-width: 2;
+}
+
+.workflow-canvas-wrapper .react-flow__edge.selected .react-flow__edge-path {
+  stroke: #6366f1;
+  stroke-width: 3;
+}
+
+/* Connection line */
+.workflow-canvas-wrapper .react-flow__connection-path {
+  stroke: #6366f1;
+  stroke-width: 2;
+}
+
+/* Attribution override */
+.workflow-canvas-wrapper .react-flow__attribution {
+  display: none;
+}
+
+/* Canvas drop indicator text */
+.canvas-empty-state {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.canvas-empty-state h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #334155;
+  margin: 0 0 8px;
+}
+
+.canvas-empty-state p {
+  font-size: 13px;
+  color: #1e293b;
+  margin: 0;
+}
